@@ -6,9 +6,8 @@ const navItems = [
   { to: '/workstations', label: 'Рабочие места' },
   { to: '/sessions', label: 'Сеансы' },
   { to: '/analytics', label: 'Аналитика' },
-  { to: '/queue', label: 'Симуляция' },
-  { to: '/settings', label: 'Настройки' },
-  { to: '/monitoring', label: 'Мониторинг' }
+  { to: '/monitoring', label: 'Мониторинг' },
+  { to: '/settings', label: 'Настройки' }
 ]
 
 export function Layout() {
