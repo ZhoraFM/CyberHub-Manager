@@ -7,7 +7,6 @@ const navItems = [
   { to: '/sessions', label: 'Сеансы' },
   { to: '/analytics', label: 'Аналитика' },
   { to: '/monitoring', label: 'Мониторинг' },
-  { to: '/settings', label: 'Настройки' }
 ]
 
 export function Layout() {
